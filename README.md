@@ -26,7 +26,7 @@ The project automatically:
 
 ---
 
-# 🛠 Tech Stack
+# Tech Stack
 
 - Python
 - Groq API

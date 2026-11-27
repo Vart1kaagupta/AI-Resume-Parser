@@ -1,18 +1,18 @@
-# 🤖 AI Resume Parser & Candidate Screening System
+#  AI Resume Parser & Candidate Screening System
 
-An AI-powered Resume Parser and Candidate Ranking System built with **Python**, **Groq Llama 3.3**, and **Pydantic**.
+An AI-powered Resume Parser and Candidate Ranking System built with Python, OpenAI/gpt-oss-120b, and Pydantic.
 
 The project automatically:
 
-- 📄 Parses resumes (PDF & DOCX)
-- 🧠 Extracts structured information using LLMs
-- 📋 Analyzes job descriptions
-- 🎯 Calculates candidate-job matching scores
-- 🏆 Ranks candidates based on suitability
+- Parses resumes (PDF & DOCX)
+- Extracts structured information using LLMs
+- Analyzes job descriptions
+- Calculates candidate-job matching scores
+- Ranks candidates based on suitability
 
 ---
 
-# 🚀 Features
+# Features
 
 - Parse PDF resumes
 - Parse DOCX resumes
@@ -30,7 +30,7 @@ The project automatically:
 
 - Python
 - Groq API
-- Llama 3.3 70B Versatile
+- openAI/gpt-oss-120b
 - Pydantic
 - PyPDF
 - python-docx
